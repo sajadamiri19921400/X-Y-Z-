@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Patient data and imaging files - keep them out of the repository
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+
+# Outputs
+*.xlsx
+*.csv
+*.npy
